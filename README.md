@@ -16,6 +16,16 @@
 | :---: | :---: |
 | ![Settings & Controls](docs/screenshots/ui_audit_settings.png) | ![VesperaPad DualSense Minimal UI](docs/screenshots/vesperapad_dualsense_minimal.png) |
 
+| Turn 1 Alpine Circuit (Day) | Wet Storm 3D Optical Rain |
+| :---: | :---: |
+| ![Turn 1 Alpine](docs/screenshots/m3_turn1_alpine_clean.png) | ![Wet Storm Rain](docs/screenshots/m3_wet_storm_3drain.png) |
+
+| Floodlit Night Racing | Golden Sunset Vista |
+| :---: | :---: |
+| ![Floodlit Night](docs/screenshots/m3_night_floodlit.png) | ![Golden Sunset](docs/screenshots/phase5_gold_turn1_sunset.png) |
+
+> Browse all **60 development & verification screenshots** in [`docs/screenshots/`](docs/screenshots/) and all **7 technical review & audit reports** in [`docs/reports/`](docs/reports/).
+
 ---
 
 ## Architecture Overview
