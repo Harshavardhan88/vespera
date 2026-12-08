@@ -1,0 +1,64 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "{DCC4EB45-4582-6351-B3BF-59B0141A17A4}",
+	"Category": "Games",
+	"Description": "Project Vespera - Commercial Photorealistic German Motorsport & Formula 1 Racing Simulator (UE 5.5 + KinetiForge Async Pacejka Physics + Lumen/Nanite + FMOD)",
+	"Modules": [
+		{
+			"Name": "VesperaUE5",
+			"Type": "Runtime",
+			"LoadingPhase": "Default",
+			"AdditionalDependencies": [
+				"Engine",
+				"CoreUObject",
+				"KinetiForge",
+				"AsyncTickPhysics"
+			]
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "KinetiForge",
+			"Enabled": true
+		},
+		{
+			"Name": "FMODStudio",
+			"Enabled": true
+		},
+		{
+			"Name": "ChaosVehiclesPlugin",
+			"Enabled": true
+		},
+		{
+			"Name": "EnhancedInput",
+			"Enabled": true
+		},
+		{
+			"Name": "Metasound",
+			"Enabled": true
+		},
+		{
+			"Name": "Niagara",
+			"Enabled": true
+		},
+		{
+			"Name": "ModelingToolsEditorMode",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "PythonScriptPlugin",
+			"Enabled": true
+		},
+		{
+			"Name": "EditorScriptingUtilities",
+			"Enabled": true
+		},
+		{
+			"Name": "FMODStudioNiagara",
+			"Enabled": true
+		}
+	]
+}

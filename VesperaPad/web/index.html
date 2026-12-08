@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>VesperaPad</title>
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div id="rotatePrompt" class="rotate-prompt">
+    <div class="rotate-card">
+      <div class="brand-mark">VESPERAPAD</div>
+      <p>Rotate your phone to landscape.</p>
+    </div>
+  </div>
+
+  <main id="cockpit" class="shell">
+    <!-- Floating Minimal Top Bar (Zero Boxes) -->
+    <header class="top-bar">
+      <div class="top-group">
+        <span id="connDot" class="led offline"></span>
+        <span id="connMode" class="meta strong">CONNECTING</span>
+        <span id="pingReadout" class="meta">-- ms</span>
+        <span id="hzReadout" class="meta">0 Hz</span>
+      </div>
+
+      <div class="top-group">
+        <button class="chip dark" data-btn="START" aria-label="Escape">ESC</button>
+        <button class="chip" data-btn="GUIDE" aria-label="Confirm">OK</button>
+        <button class="chip" data-btn="BACK" aria-label="Reset">RST</button>
+      </div>
+
+      <div class="top-group">
+        <button id="btnBle" class="chip">BT</button>
+        <button id="btnGyro" class="chip">GYRO</button>
+        <button id="btnSens" class="chip" style="display:none;">16&deg;</button>
+        <button id="btnZero" class="chip" style="display:none;">ZERO</button>
+        <button id="btnFs" class="chip">FULL</button>
+      </div>
+    </header>
+
+    <!-- Open Airy Surface with Floating Circular & Pill Controls -->
+    <section class="stage">
+      <!-- LEFT SHOULDER & CIRCULAR STEERING DISC -->
+      <div class="cluster left-cluster">
+        <button class="shoulder" data-btn="LB">
+          <span>LB</span>
+          <strong>SHIFT &minus;</strong>
+        </button>
+
+        <div class="left-body">
+          <div id="steerTrack" class="steer-disc" aria-label="Steering">
+            <div class="disc-ring"></div>
+            <div class="disc-axis"></div>
+            <div id="steerFill" class="disc-arc"></div>
+            <div id="steerKnob" class="disc-puck">
+              <span id="steerDeg">0&deg;</span>
+            </div>
+          </div>
+
+          <div class="dpad-cluster">
+            <button class="d-btn up" data-btn="UP" aria-label="Up">&#9650;</button>
+            <button class="d-btn left" data-btn="LEFT" aria-label="Left">&#9664;</button>
+            <button class="d-btn right" data-btn="RIGHT" aria-label="Right">&#9654;</button>
+            <button class="d-btn down" data-btn="DOWN" aria-label="Down">&#9660;</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- FLOATING BOTTOM-CENTER ACTION DOTS (Open Negative Space Above) -->
+      <div class="center-pills">
+        <button class="pill-btn" data-btn="Y">CAM</button>
+        <button class="pill-btn" data-btn="X">DRS</button>
+        <button class="pill-btn" data-btn="B">ERS</button>
+        <button class="pill-btn dark" data-btn="A">HBK</button>
+      </div>
+
+      <!-- RIGHT SHOULDER & SCULPTED FLOATING PILL PEDALS -->
+      <div class="cluster right-cluster">
+        <button class="shoulder primary" data-btn="RB">
+          <span>RB</span>
+          <strong>SHIFT +</strong>
+        </button>
+
+        <div class="pedal-pair">
+          <div id="brakePedal" class="pedal brake" data-pedal="LT">
+            <div class="pedal-fill"></div>
+            <span id="brkPct" class="pedal-pct">0%</span>
+            <div class="pedal-name">
+              <strong>BRK</strong>
+              <small>LT</small>
+            </div>
+          </div>
+
+          <div id="throttlePedal" class="pedal throttle" data-pedal="RT">
+            <div class="pedal-fill"></div>
+            <span id="thrPct" class="pedal-pct">0%</span>
+            <div class="pedal-name">
+              <strong>THR</strong>
+              <small>RT</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/controller.js"></script>
+</body>
+</html>

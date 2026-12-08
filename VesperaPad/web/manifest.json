@@ -1,0 +1,10 @@
+{
+  "name": "VesperaPad",
+  "short_name": "VesperaPad",
+  "description": "Ultra-minimal Bluetooth LE & Wi-Fi Racing Controller",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#F2F3F5",
+  "theme_color": "#F2F3F5"
+}

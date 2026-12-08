@@ -1,0 +1,43 @@
+# Unreal Engine 5 generated/cache folders
+**/Binaries/
+**/Build/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/.vs/
+**/.vscode/
+**/.idea/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.pdb
+*.log
+
+# Rust build artifacts
+**/target/
+
+# VesperaPad compiled binaries & local TLS certificates (never commit private keys!)
+VesperaPad/bin/
+VesperaPad/certs/
+*.pfx
+*.pem
+*.key
+*.exe
+*.obj
+
+# Large binary game content packs (tracked outside Git / LFS)
+VesperaUE5/Content/**/*.uasset
+VesperaUE5/Content/**/*.umap
+VesperaUE5/Content/**/*.bank
+*.pak
+*.utoc
+*.ucas
+*.fbx
+*.blend
+*.wav
+*.ogg
+
+# OS junk
+.DS_Store
+Thumbs.db

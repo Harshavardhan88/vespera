@@ -1,0 +1,11 @@
+[package]
+name = "vespera-telemetry"
+version = "1.0.0"
+edition = "2021"
+description = "Project Vespera — Standalone 120Hz UDP Telemetry Receiver, MoTeC CSV Lap Logger & Live JSON Dashboard Server"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = "symbols"
