@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{ff159a1a-aa06-4125-aa40-e50f1f27dd3c}">
+		<property name="name">
+			<value>GearboxKmh</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a418e0de-c7d0-05c9-280a-b529dc02e12e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{49146c5b-3d77-45bf-a4f3-2c4359b7b64d}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{49146c5b-3d77-45bf-a4f3-2c4359b7b64d}">
+		<property name="maximum">
+			<value>380</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

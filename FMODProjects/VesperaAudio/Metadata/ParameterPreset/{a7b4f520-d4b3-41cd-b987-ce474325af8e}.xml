@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{a7b4f520-d4b3-41cd-b987-ce474325af8e}">
+		<property name="name">
+			<value>Load</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a418e0de-c7d0-05c9-280a-b529dc02e12e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{1dc00c60-ddd4-4ab0-84ab-1f82563be55c}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{1dc00c60-ddd4-4ab0-84ab-1f82563be55c}">
+		<property name="minimum">
+			<value>-1</value>
+		</property>
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

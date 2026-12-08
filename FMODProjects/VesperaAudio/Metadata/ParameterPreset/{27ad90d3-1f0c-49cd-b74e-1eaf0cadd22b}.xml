@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{27ad90d3-1f0c-49cd-b74e-1eaf0cadd22b}">
+		<property name="name">
+			<value>TireSlip</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a418e0de-c7d0-05c9-280a-b529dc02e12e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{c1d950fa-d588-4696-b473-5eb63b1d6ed5}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{c1d950fa-d588-4696-b473-5eb63b1d6ed5}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

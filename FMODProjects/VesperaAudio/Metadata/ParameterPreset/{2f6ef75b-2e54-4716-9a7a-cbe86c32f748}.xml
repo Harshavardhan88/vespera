@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{2f6ef75b-2e54-4716-9a7a-cbe86c32f748}">
+		<property name="name">
+			<value>KerbIntensity</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a418e0de-c7d0-05c9-280a-b529dc02e12e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{23cabbdf-b225-4d47-a152-525908f476da}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{23cabbdf-b225-4d47-a152-525908f476da}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>

@@ -7,12 +7,18 @@
 **/.vs/
 **/.vscode/
 **/.idea/
+**/__pycache__/
 *.sln
 *.suo
 *.opensdf
 *.sdf
 *.pdb
 *.log
+
+# FMOD Studio cache
+FMODProjects/**/.unsaved/
+FMODProjects/**/.user/
+FMODProjects/**/.cache/
 
 # Rust build artifacts
 **/target/
@@ -26,17 +32,13 @@ VesperaPad/certs/
 *.exe
 *.obj
 
-# Large binary game content packs (tracked outside Git / LFS)
-VesperaUE5/Content/**/*.uasset
-VesperaUE5/Content/**/*.umap
-VesperaUE5/Content/**/*.bank
+# Single >100 MB UE5 asset (115.7 MB — exceeds GitHub's 100 MB raw Git limit; attached to Release v1.0.0 & restored via .\restore_heavy_assets.ps1)
+VesperaUE5/Content/Vehicles/Porsche_911_GT3RS/SK_Porsche_911_GT3RS.uasset
+
+# Packaged Shipping archive containers (attached to GitHub Release v1.0.0)
 *.pak
 *.utoc
 *.ucas
-*.fbx
-*.blend
-*.wav
-*.ogg
 
 # OS junk
 .DS_Store

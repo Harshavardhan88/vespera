@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{22eb24ee-c566-4ddd-9aaf-166a2296279d}">
+		<property name="name">
+			<value>GravelIntensity</value>
+		</property>
+		<relationship name="folder">
+			<destination>{a418e0de-c7d0-05c9-280a-b529dc02e12e}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{b334aa0c-5c73-4f53-9a7b-684ba5746123}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{b334aa0c-5c73-4f53-9a7b-684ba5746123}">
+		<property name="initialValue">
+			<value>0</value>
+		</property>
+	</object>
+</objects>
